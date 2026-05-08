@@ -1,0 +1,23 @@
+{
+  "name": "academic-self-concept-miniapp",
+  "displayName": "学业自我概念",
+  "version": "0.1.0",
+  "description": "学业自我概念微信小程序项目骨架",
+  "scripts": {
+    "cloudfunctions:sync": "powershell -ExecutionPolicy Bypass -File .\\scripts\\sync-cloudfunctions.ps1",
+    "weapp:auto:start": "powershell -ExecutionPolicy Bypass -File .\\scripts\\start-weapp-automation.ps1",
+    "weapp:auto:check": "powershell -ExecutionPolicy Bypass -File .\\scripts\\check-weapp-automation.ps1"
+  },
+  "keywords": [
+    "uni-app",
+    "wechat-miniprogram"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "miniprogram-automator": "^0.12.1"
+  },
+  "engines": {
+    "HBuilderX": "^3.99"
+  }
+}

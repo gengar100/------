@@ -1,0 +1,88 @@
+{
+  "pages": [
+    {
+      "path": "pages/result/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "测评结果"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "个人信息"
+      }
+    },
+    {
+      "path": "pages/questionnaire-intro/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "问卷说明"
+      }
+    },
+    {
+      "path": "pages/questionnaire/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "问卷作答"
+      }
+    },
+    {
+      "path": "pages/study/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "学习目标与记录"
+      }
+    },
+    {
+      "path": "pages/compare/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "历史对比"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "微信登录"
+      }
+    },
+    {
+      "path": "pages/teacher/auth/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "教师验证"
+      }
+    },
+    {
+      "path": "pages/teacher/dashboard/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "教师首页"
+      }
+    },
+    {
+      "path": "pages/teacher/students/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "学生列表"
+      }
+    },
+    {
+      "path": "pages/teacher/student-detail/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "学生详情"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "学业自我概念",
+    "navigationBarBackgroundColor": "#faf5ee",
+    "backgroundColor": "#faf5ee"
+  }
+}

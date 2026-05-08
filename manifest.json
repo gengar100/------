@@ -1,0 +1,15 @@
+{
+    "name" : "学业自我概念",
+    "appid" : "__UNI__EA13020",
+    "description" : "",
+    "versionName" : "0.1.0",
+    "versionCode" : 100,
+    "vueVersion" : "3",
+    "mp-weixin" : {
+        "appid" : "wx1b0d1edea6df5838",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    }
+}

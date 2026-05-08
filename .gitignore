@@ -1,0 +1,7 @@
+# Build outputs
+node_modules/
+.codex/
+.claude/
+unpackage/cache/
+unpackage/dist/
+unpackage/dist/**/.sourcemap/
